@@ -1,0 +1,30 @@
+runConfig:
+  cpu: 1
+  memoryMiB: 1024
+  minInstances: 0
+  maxInstances: 10
+  concurrency: 80
+
+env:
+  - variable: KEVDEV_API_URL
+    value: "https://www.kevdev.net.ar"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: KEVDEV_CLIENT_ID
+    value: "E3m06nKWjQsVOwts3TzR"
+    availability:
+      - BUILD
+      - RUNTIME
+  - variable: ADMIN_PASSWORD
+    secret: MV_ELECTRICISTA_ADMIN_PASSWORD
+    availability:
+      - RUNTIME
+  - variable: JWT_SECRET
+    secret: MV_ELECTRICISTA_JWT_SECRET
+    availability:
+      - RUNTIME
+  - variable: KEVDEV_PAYMENTS_SECRET
+    secret: MV_ELECTRICISTA_KEVDEV_PAYMENTS_SECRET
+    availability:
+      - RUNTIME
